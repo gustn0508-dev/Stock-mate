@@ -1,0 +1,154 @@
+{
+  "updated_at": "2026-12-12 13:34 KST",
+  "indices": {
+    "KOSPI": {
+      "v": 5064.32,
+      "c": -5.36
+    },
+    "KOSDAQ": {
+      "v": 707.88,
+      "c": -3.53
+    }
+  },
+  "top5": [
+    {
+      "name": "삼성전자",
+      "code": "005930",
+      "market": "KOSPI",
+      "price": 179500,
+      "chg": -3.96,
+      "val": "2조 7,468억원",
+      "url": "https://finance.naver.com/item/main.naver?code=005930"
+    },
+    {
+      "name": "SK하이닉스",
+      "code": "000660",
+      "market": "KOSPI",
+      "price": 1194000,
+      "chg": -5.84,
+      "val": "3조 5,155억원",
+      "url": "https://finance.naver.com/item/main.naver?code=000660"
+    },
+    {
+      "name": "SK스퀘어",
+      "code": "402340",
+      "market": "KOSPI",
+      "price": 697000,
+      "chg": -6.32,
+      "val": "2,944억원",
+      "url": "https://finance.naver.com/item/main.naver?code=402340"
+    },
+    {
+      "name": "LG에너지솔루션",
+      "code": "373220",
+      "market": "KOSPI",
+      "price": 335000,
+      "chg": -1.47,
+      "val": "839억원",
+      "url": "https://finance.naver.com/item/main.naver?code=373220"
+    },
+    {
+      "name": "삼성바이오로직스",
+      "code": "207940",
+      "market": "KOSPI",
+      "price": 1449000,
+      "chg": -0.75,
+      "val": "752억원",
+      "url": "https://finance.naver.com/item/main.naver?code=207940"
+    }
+  ],
+  "gainers": [
+    {
+      "name": "엔키화이트햇",
+      "code": "0091L0",
+      "market": "KOSDAQ",
+      "price": 55100,
+      "chg": 233.94,
+      "val": "1조 3,078억원",
+      "url": "https://finance.naver.com/item/main.naver?code=0091L0"
+    },
+    {
+      "name": "이스트에이드",
+      "code": "239340",
+      "market": "KOSDAQ",
+      "price": 3250,
+      "chg": 30.0,
+      "val": "9.9억원",
+      "url": "https://finance.naver.com/item/main.naver?code=239340"
+    },
+    {
+      "name": "인텔리빅스",
+      "code": "420610",
+      "market": "KOSDAQ",
+      "price": 10280,
+      "chg": 29.96,
+      "val": "240억원",
+      "url": "https://finance.naver.com/item/main.naver?code=420610"
+    },
+    {
+      "name": "브릴스",
+      "code": "468670",
+      "market": "KOSDAQ",
+      "price": 16790,
+      "chg": 29.95,
+      "val": "691억원",
+      "url": "https://finance.naver.com/item/main.naver?code=468670"
+    },
+    {
+      "name": "웰킵스하이텍",
+      "code": "043590",
+      "market": "KOSDAQ",
+      "price": 2325,
+      "chg": 29.53,
+      "val": "14.8억원",
+      "url": "https://finance.naver.com/item/main.naver?code=043590"
+    }
+  ],
+  "losers": [
+    {
+      "name": "제테마",
+      "code": "216080",
+      "market": "KOSDAQ",
+      "price": 4805,
+      "chg": -27.64,
+      "val": "218억원",
+      "url": "https://finance.naver.com/item/main.naver?code=216080"
+    },
+    {
+      "name": "나노실리칸첨단소재",
+      "code": "286750",
+      "market": "KOSDAQ",
+      "price": 1085,
+      "chg": -26.04,
+      "val": "7.08억원",
+      "url": "https://finance.naver.com/item/main.naver?code=286750"
+    },
+    {
+      "name": "제이케이시냅스",
+      "code": "060230",
+      "market": "KOSDAQ",
+      "price": 614,
+      "chg": -19.0,
+      "val": "8.96억원",
+      "url": "https://finance.naver.com/item/main.naver?code=060230"
+    },
+    {
+      "name": "비엘팜텍",
+      "code": "065170",
+      "market": "KOSDAQ",
+      "price": 1470,
+      "chg": -17.55,
+      "val": "12.6억원",
+      "url": "https://finance.naver.com/item/main.naver?code=065170"
+    },
+    {
+      "name": "깨끗한나라우",
+      "code": "004545",
+      "market": "KOSPI",
+      "price": 5280,
+      "chg": -17.11,
+      "val": "7.81억원",
+      "url": "https://finance.naver.com/item/main.naver?code=004545"
+    }
+  ]
+}
